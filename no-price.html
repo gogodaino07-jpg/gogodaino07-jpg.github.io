@@ -4,12 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>가격이 안 나오는 상품 - 얼마지?</title>
+<!-- 가격이 나오게 된 상품을 맨 위에 넣을 때 content 에 날짜(예: 2027-01-15)를 적으면, 앱 설정의 이 항목에 NEW 가 붙는다 -->
+<meta name="news" content="">
 <style>
   * { box-sizing: border-box; }
   body { font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", Roboto, sans-serif; max-width: 560px; margin: 0 auto; padding: 14px 20px 32px; color: #191F28; background: #fff; line-height: 1.45; word-break: keep-all; }
   /* 앱에서는 위쪽 막대에 같은 제목이 있어 화면에는 보이지 않게 하고, 화면 읽기 기능에만 들리게 둔다 */
   h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
-  section { margin-bottom: 20px; }
+  section + section { margin-top: 20px; }
   h2 { font-size: 18px; letter-spacing: -.3px; margin: 0 0 2px; }
   .how { margin: 0 0 10px; font-size: 14px; color: #4E5968; }
   .how b { color: #3A3FD1; }
@@ -20,7 +22,6 @@
   li b { display: block; font-size: 16px; line-height: 1.35; }
   li small { display: block; font-size: 13px; color: #4E5968; }
   .blue ul { background: #ECEDFD; }
-  .muted { font-size: 12px; color: #6B7684; margin: 0; }
 </style>
 </head>
 <body>
@@ -46,7 +47,5 @@
     <li><span class="icon" aria-hidden="true">🚬</span><div><b>담배</b><small>전자담배 포함</small></div></li>
   </ul>
 </section>
-
-<p class="muted">2026년 12월 29일에 확인한 내용이에요.</p>
 </body>
 </html>

@@ -8,7 +8,7 @@ GitHub Pages 사이트입니다. 앱 소개 페이지와 각 앱의 개인정보
 
 | 파일 | 내용 |
 | --- | --- |
-| `index.html` | 얼마지? - 바코드 최저가 스캐너 소개 |
+| `index.html` | 얼마지? - 최저가 스캐너 소개 |
 | `privacy.html` | 얼마지? 개인정보처리방침 |
 | `capchallenge-privacy.html` | 병뚜껑 챔피언십 개인정보처리방침 |
 | `hakwonkok-privacy.html` | 학원콕 개인정보처리방침 |
